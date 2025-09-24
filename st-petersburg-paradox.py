@@ -2,10 +2,10 @@ import random
 # import matplotlib.pyplot as plt
 
 def main():
-    simulations = [100, 1000, 10000, 100000, 1000000, 10000000]
+    simulation_counts = [100, 1000, 10000, 100000, 1000000]
     results = []
 
-    for n in simulations:
+    for n in simulation_counts:
         total_payout = 0
         max_payout = 0
         for _ in range(n):
