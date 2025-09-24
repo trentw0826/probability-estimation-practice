@@ -1,8 +1,7 @@
 import random
-# import matplotlib.pyplot as plt
 
 def main():
-    simulation_counts = [100, 1000, 10000, 100000, 1000000]
+    simulation_counts = [100, 1000, 10000, 100000, 1000000, 10000000]
     results = []
 
     for n in simulation_counts:
